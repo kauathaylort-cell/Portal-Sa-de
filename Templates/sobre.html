@@ -1,0 +1,30 @@
+
+{% extends "base.html" %}
+
+{% block titulo %}Sobre | Portal Saúde{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao sobre">
+    <img src="{{ url_for('static', filename='img/hospital.jpg') }}"
+         alt="Estrutura de atendimento em saúde">
+
+    <div>
+        <h1>Sobre o Portal Saúde</h1>
+
+        <p>
+            O Portal Saúde é um projeto informativo criado para
+            facilitar o acesso a conteúdos relacionados à saúde.
+        </p>
+
+        <p>
+            Nosso objetivo é reunir informações sobre prevenção,
+            atendimento, serviços e qualidade de vida.
+        </p>
+
+        <h3>Missão</h3>
+        <p>Promover informação e conscientização sobre saúde.</p>
+    </div>
+</section>
+
+{% endblock %}

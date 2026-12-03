@@ -1,0 +1,41 @@
+
+{% extends "base.html" %}
+
+{% block titulo %}Notícias | Portal Saúde{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao">
+    <h1>Notícias e informações</h1>
+
+    <p class="subtitulo">
+        Acompanhe informações e conteúdos educativos sobre saúde.
+    </p>
+
+    <div class="grade">
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/vacinacao.jpg') }}"
+                 alt="Vacinação">
+            <h3>Importância da vacinação</h3>
+            <p>Entenda como as vacinas ajudam na prevenção de doenças.</p>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/prevencao.jpg') }}"
+                 alt="Hábitos saudáveis">
+            <h3>Hábitos saudáveis</h3>
+            <p>Pequenas atitudes podem melhorar sua qualidade de vida.</p>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/medico.jpg') }}"
+                 alt="Atendimento médico">
+            <h3>A importância dos exames</h3>
+            <p>O acompanhamento preventivo ajuda a cuidar da saúde.</p>
+        </article>
+
+    </div>
+</section>
+
+{% endblock %}

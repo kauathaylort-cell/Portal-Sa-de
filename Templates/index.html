@@ -1,0 +1,66 @@
+
+{% extends "base.html" %}
+
+{% block titulo %}Início | Portal Saúde{% endblock %}
+
+{% block conteudo %}
+
+<section class="banner">
+    <div class="banner-conteudo">
+        <span class="etiqueta">SAÚDE PARA TODOS</span>
+
+        <h1>Cuidar da saúde é cuidar da vida.</h1>
+
+        <p>
+            Encontre informações, serviços e orientações
+            para cuidar melhor de você e da sua família.
+        </p>
+
+        <a href="/servicos" class="botao">
+            Conheça nossos serviços
+        </a>
+    </div>
+
+    <img src="{{ url_for('static', filename='img/banner-saude.jpg') }}"
+         alt="Profissionais da área da saúde">
+</section>
+
+<section class="secao">
+    <h2>Nossos principais serviços</h2>
+    <p class="subtitulo">Conheça o que oferecemos.</p>
+
+    <div class="grade">
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/medico.jpg') }}"
+                 alt="Atendimento médico">
+            <h3>Atendimento médico</h3>
+            <p>Informações sobre consultas e atendimentos.</p>
+            <a href="/servicos">Saiba mais →</a>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/vacinacao.jpg') }}"
+                 alt="Vacinação">
+            <h3>Vacinação</h3>
+            <p>Informações sobre campanhas de vacinação.</p>
+            <a href="/servicos">Saiba mais →</a>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/farmacia.jpg') }}"
+                 alt="Medicamentos">
+            <h3>Medicamentos</h3>
+            <p>Orientações e informações sobre medicamentos.</p>
+            <a href="/servicos">Saiba mais →</a>
+        </article>
+
+    </div>
+</section>
+
+<section class="destaque">
+    <h2>Cuide da sua saúde!</h2>
+    <p>A prevenção é uma das melhores formas de cuidar da vida.</p>
+</section>
+
+{% endblock %}

@@ -1,0 +1,30 @@
+
+{% extends "base.html" %}
+
+{% block titulo %}Unidades | Portal Saúde{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao">
+
+    <h1>Localidades e unidades de saúde</h1>
+
+    <p class="subtitulo">
+        Consulte os estados brasileiros e suas regiões.
+    </p>
+
+    <button id="buscarEstados" class="botao">
+        Consultar estados
+    </button>
+
+    <div id="resultadoEstados" class="grade resultado">
+        <p>Clique no botão para carregar os estados.</p>
+    </div>
+
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/api.js') }}"></script>
+{% endblock %}

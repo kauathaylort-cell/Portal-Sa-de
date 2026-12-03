@@ -1,0 +1,47 @@
+
+{% extends "base.html" %}
+
+{% block titulo %}Serviços | Portal Saúde{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao">
+    <h1>Nossos serviços</h1>
+    <p class="subtitulo">
+        Conheça os principais serviços e orientações de saúde.
+    </p>
+
+    <div class="grade">
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/medico.jpg') }}"
+                 alt="Consulta médica">
+            <h3>Consultas médicas</h3>
+            <p>Informações sobre consultas e atendimento profissional.</p>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/vacinacao.jpg') }}"
+                 alt="Campanha de vacinação">
+            <h3>Vacinação</h3>
+            <p>Informações sobre imunização e campanhas.</p>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/farmacia.jpg') }}"
+                 alt="Farmácia">
+            <h3>Assistência farmacêutica</h3>
+            <p>Orientações sobre o uso correto de medicamentos.</p>
+        </article>
+
+        <article class="card">
+            <img src="{{ url_for('static', filename='img/prevencao.jpg') }}"
+                 alt="Prevenção de doenças">
+            <h3>Prevenção</h3>
+            <p>Orientações para uma vida mais saudável.</p>
+        </article>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block titulo %}Portal Saúde{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="cabecalho">
+    <a href="/" class="logo">
+        <span class="logo-icon">✚</span>
+        <span>Portal <strong>Saúde</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Abrir menu" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <a href="/">Início</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/unidades">Unidades</a>
+        <a href="/noticias">Notícias</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/contato">Contato</a>
+    </nav>
+</header>
+
+<main>
+    {% block conteudo %}{% endblock %}
+</main>
+
+<footer class="rodape">
+    <div>
+        <h2>Portal Saúde</h2>
+        <p>Informação, prevenção e cuidado para todos.</p>
+    </div>
+
+    <p>© 2026 Portal Saúde. Todos os direitos reservados.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+{% block scripts %}{% endblock %}
+
+</body>
+</html>
